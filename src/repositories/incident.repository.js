@@ -13,7 +13,7 @@ class IncidentRepository {
     }
 
     create(data) {
-      const newIncident = { id: this.idCounter++, ...data, completed: false };
+      const newIncident = { id: this.idCounter++, ...data};
       this.incidents.push(newIncident);
       return newIncident;
     }
