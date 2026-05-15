@@ -1,3 +1,5 @@
+import service from '../services/Incident.service.js';
+
 class IncidentController {
   async getAll(request, reply) {
     return service.getAll();
