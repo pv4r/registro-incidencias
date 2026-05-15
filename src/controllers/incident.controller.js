@@ -1,4 +1,4 @@
-import service from '../services/Incident.service.js';
+import service from '../services/incident.service.js';
 
 class IncidentController {
   async getAll(request, reply) {
