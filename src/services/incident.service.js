@@ -1,3 +1,5 @@
+import repo from '../repositories/incident.repository.js';
+
 class IncidentService {
   getAll() {
     return repo.findAll();
